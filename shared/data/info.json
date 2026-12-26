@@ -1,0 +1,344 @@
+{
+  "longitude": -90.1523782,
+  "input_id": "6efb621c-7352-4a72-83e7-26d0f62f023e",
+  "link": "https://www.google.com/maps/place/Internal+Pipe+Sewer+%26+Drain+Services,+LLC/data=!4m7!3m6!1s0x4c262434897c2bcf:0xdead87a22fb4f153!8m2!3d29.9956887!4d-90.1523782!16s%2Fg%2F11sst9tjrw!19sChIJzyt8iTQkJkwRU_G0L6KHrd4?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "16045630178045784403",
+  "title": "Internal Pipe Sewer & Drain Services, LLC",
+  "categories": [
+    "Plumber",
+    "Contractor",
+    "Drainage service",
+    "Water jet cutting service"
+  ],
+  "category": "Plumber",
+  "address": "One Galleria Blvd Suite 1900, Metairie, LA 70001",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "7 AM–12 AM"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Open 24 hours"
+    ],
+    "Thursday": [
+      "7 AM–12 AM"
+    ],
+    "Tuesday": [
+      "7 AM–12 AM"
+    ],
+    "Wednesday": [
+      "7 AM–12 AM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(504) 265-1373",
+  "plus_code": "XRWX+72 Metairie, Louisiana",
+  "review_count": 15,
+  "review_rating": 4.9,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 14
+  },
+  "latitude": 29.9956887,
+  "longtitude": -90.1523782,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeWMYUMZI1UKcAEr0OuVMdA0xF_GS0rtgW4sLGJgFGz-R1xcEIWyCMvlv0tD6WUvKBh4I4R6y9feGTpUf7vKzPrzHQJWpQ7gW3sU4PaTxUDx0oHVL72gytixqR97Sf3jv_PZzew=w408-h306-k-no",
+  "timezone": "America/Chicago",
+  "price_range": "",
+  "data_id": "0x4c262434897c2bcf:0xdead87a22fb4f153",
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LxgBjV838xzm9k0qu3fNJQ",
+  "place_id": "ChIJzyt8iTQkJkwRU_G0L6KHrd4",
+  "images": [
+    {
+      "title": "All",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R1CtEnEeM4xDPGZRYieFvvhAzt_7iKhBmmes2Z7_0K51d9z9sOXkExSJXGzk4e7u0d75iJ658tzvLEXmDNYF8TWgr9-xS8hiqbK6S3eQ_7kRI4g7mKxueVD6QRNTwAZ2gd8S3Q=w397-h298-k-no"
+    },
+    {
+      "title": "Pipe",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Snf1r9Hgb9Wq0IaZbXIGWSHfvD3OA7nPv6QRkbL02zXOMoC27DIat_p6aDo9YqYF7uA9UMtJVVAa3c010GN1WocN1qyUQO0q0KavFtZqyarLg6mAyudlEGABF2rfyMWLYeB3ZxBg=w224-h298-k-no"
+    },
+    {
+      "title": "Videos",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S4ootdsxwY05Weh7RKH4WlIK8u8dVG5Z0QP95fi-_KABrJgAbpe_-kyppvLK7Qjex_bTRTgW28GT43jmXAGeONRA8KzJy7iqvAwKpU2kriBP-XgO-fooHQk2f3xTQbznw9uUP6dpUG5P6R=w224-h336-k-no"
+    },
+    {
+      "title": "By owner",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TFNdYWvdFHd03-bCpNj8TwMIaJWFmopXq177uRZLrQ_60EwwECuGj3wxId72hx7cIFs9Zx3S7YmgWyUa9oS6ia2aEeK1RzUb_Llgtj1VWuf1ht8BnCrw5FXVmAVpTlrmZfn8nWODlgX95I=w224-h298-k-no"
+    },
+    {
+      "title": "Street View & 360°",
+      "image": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=LxgBjV838xzm9k0qu3fNJQ&cb_client=maps_sv.tactile.gps&w=224&h=298&yaw=87.240364&pitch=0&thumbfov=100"
+    }
+  ],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "112043005744807467940",
+    "name": "Internal Pipe Sewer & Drain Services, LLC (Owner)",
+    "link": "https://www.google.com/maps/contrib/112043005744807467940"
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "One Galleria Blvd Suite 1900",
+    "city": "Metairie",
+    "postal_code": "70001",
+    "state": "Louisiana",
+    "country": "US"
+  },
+  "credit_cards_accepted": [
+    "American Express",
+    "Discover",
+    "MasterCard",
+    "VISA"
+  ],
+  "about": [
+    {
+      "id": "service_options",
+      "name": "Service options",
+      "options": [
+        {
+          "name": "Online estimates",
+          "enabled": true
+        },
+        {
+          "name": "Onsite services",
+          "enabled": true
+        },
+        {
+          "name": "Language assistance",
+          "enabled": false,
+          "values": [
+            "English",
+            "Spanish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "offerings",
+      "name": "Offerings",
+      "options": [
+        {
+          "name": "Repair services",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "name": "Payments",
+      "options": [
+        {
+          "name": "Credit cards",
+          "enabled": true,
+          "values": [
+            "American Express",
+            "Discover",
+            "MasterCard",
+            "VISA"
+          ]
+        },
+        {
+          "name": "NFC mobile payments",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Iron Lion",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocID3DGNqVH3G5B0qQmbYbgLxbQ2uxMJWg1vUVxf_a0OMnDh79s=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "There was a recurring drain line problem that was cleared professionally at least twice over the course of about 5 years.\n\nThis team came and diagnosed a deteriorated sewer line.   They scheduled the work quickly and managed to offer to begin 2 days before the agreed upon start time.   We welcomed the offer and the work was promptly completed.\n\nThroughout the process, the team patiently explained all parts of project including probable cause, remediation processes and future implications.\n\nMy understanding of this work is significantly more than a novice.    Their pricing was fair.\n\nThese professionals take their craft and commitment to service seriously.",
+      "Images": null,
+      "When": "11 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKaVpGaDVZVVJCTWtsMlFreFFSV280ZGxkblZFRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/117946794134920081651/reviews?hl=en-US",
+      "posted_at_unix_micros": 1765917495186870,
+      "updated_at_unix_micros": 1765917495186870,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "There was a recurring drain line problem that was cleared professionally at least twice over the course of about 5 years.\n\nThis team came and diagnosed a deteriorated sewer line.   They scheduled the work quickly and managed to offer to begin 2 days before the agreed upon start time.   We welcomed the offer and the work was promptly completed.\n\nThroughout the process, the team patiently explained all parts of project including probable cause, remediation processes and future implications.\n\nMy understanding of this work is significantly more than a novice.    Their pricing was fair.\n\nThese professionals take their craft and commitment to service seriously.",
+      "text_translated": "",
+      "published_at": "2025-12-16T20:38:15.18687Z"
+    },
+    {
+      "Name": "Stacey Delight",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJL0phb6dlw334KK_H2Nip93XGs4O_IPEdji7H0AFF7oS05TA=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Perfection is my word of choice to describe Josue G. and Da'Jour B. with Internal Pipe! I needed these gentleman at a very important time and they came in and resolved things like it never happened! The prompt response, professionalism and price was unreal.\n\nWe had a clog that caused issue throughout the entire house right before preparing to welcome a guest for Memorial Day weekend. My husband came across Internal Pipe and gave them a call for services. They arrived to our home within 45min of us calling them, quickly assessed what the issue was and within 25min of entering our home, they were done!\n\nThey were extremely kind and trustworthy as they made things happen. They explained to both my husband and myself what the issue was for our own knowledge. Josue and Da'Jour thoroughly cleaned up behind themselves, making it very easy to quickly sanitize my guest bath and welcome my guest.\n\nThe price was more than fair and extremely reasonable considering this was an emergency call. On a more personal note, they were a pleasure to be around!\n\nThank you guys so much and many blessings to you both.",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChZDSUhNMG9nS0VPT0VvdGVKcE55d013EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113278125794663094789/reviews?hl=en-US",
+      "posted_at_unix_micros": 1748663578543819,
+      "updated_at_unix_micros": 1748663578543819,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Perfection is my word of choice to describe Josue G. and Da'Jour B. with Internal Pipe! I needed these gentleman at a very important time and they came in and resolved things like it never happened! The prompt response, professionalism and price was unreal.\n\nWe had a clog that caused issue throughout the entire house right before preparing to welcome a guest for Memorial Day weekend. My husband came across Internal Pipe and gave them a call for services. They arrived to our home within 45min of us calling them, quickly assessed what the issue was and within 25min of entering our home, they were done!\n\nThey were extremely kind and trustworthy as they made things happen. They explained to both my husband and myself what the issue was for our own knowledge. Josue and Da'Jour thoroughly cleaned up behind themselves, making it very easy to quickly sanitize my guest bath and welcome my guest.\n\nThe price was more than fair and extremely reasonable considering this was an emergency call. On a more personal note, they were a pleasure to be around!\n\nThank you guys so much and many blessings to you both.",
+      "text_translated": "",
+      "reply_text_original": "We thank you for an amazing review & trusting us!",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1748819209000000,
+      "reply_updated_at_unix_micros": 1748819209000000,
+      "published_at": "2025-05-31T03:52:58.543819Z"
+    },
+    {
+      "Name": "Dianne Lowenthal",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIsQsfJ6dAybaFQq7_aWaVeNVVIs9Y33It0f1b31XZWwBioSg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Josue was so professional and extremely nice! My mother had a sewer clog at 11:30 PM that needed attention right away. I called him and he personally came with his helper and cleared the clog. At 1:45 AM when he finished clearing the sewer line he still had a smile on his face and never seemed bothered that it was in the middle of the night. I would highly recommend him and will definitely use him again!",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tnMVNHMXpTbUZSTkdwWlpqbFNjRmh5YTNCSmEzYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/106411070533682921297/reviews?hl=en-US",
+      "posted_at_unix_micros": 1753991053924730,
+      "updated_at_unix_micros": 1754052278890625,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Josue was so professional and extremely nice! My mother had a sewer clog at 11:30 PM that needed attention right away. I called him and he personally came with his helper and cleared the clog. At 1:45 AM when he finished clearing the sewer line he still had a smile on his face and never seemed bothered that it was in the middle of the night. I would highly recommend him and will definitely use him again!",
+      "text_translated": "",
+      "reply_text_original": "Wow, your words just made our day! We're thrilled to know you had such a positive experience with our team! Thank you.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1754967522000000,
+      "reply_updated_at_unix_micros": 1754967522000000,
+      "published_at": "2025-07-31T19:44:13.92473Z"
+    },
+    {
+      "Name": "Dayana Zuniga",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKXy8n-QaEoY-7ALO9NWWmwVGlWm4TwsnwQ67fmAzKsHHo9yWM=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Over a year ago I got a Liberty drain pump installed for our suite in New Orleans, as the location only uses this technique. Before reaching out to Internal Pipe, I had other plumbers do tacky jobs, or do the job completely wrong causing the pump to backup and overflow constantly atleast twice a year.. I did not know this until Josue( the owner) explained to me why he had to install the pump his way lol.\nA year later I have had NO issues with the pump.\nTruly grateful for this company’s outstanding work etiquette.\n10/10 recommend",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCVkxYaDZXaTExWXpWVVVIZGxjMGRqVjBsQlYyYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/117541563157392525974/reviews?hl=en-US",
+      "posted_at_unix_micros": 1759721578999539,
+      "updated_at_unix_micros": 1759721578999539,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Over a year ago I got a Liberty drain pump installed for our suite in New Orleans, as the location only uses this technique. Before reaching out to Internal Pipe, I had other plumbers do tacky jobs, or do the job completely wrong causing the pump to backup and overflow constantly atleast twice a year.. I did not know this until Josue( the owner) explained to me why he had to install the pump his way lol.\nA year later I have had NO issues with the pump.\nTruly grateful for this company’s outstanding work etiquette.\n10/10 recommend",
+      "text_translated": "",
+      "published_at": "2025-10-06T03:32:58.999539Z"
+    },
+    {
+      "Name": "Craig A Silva",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIT1PLTf6UBBYlryjGr98ET0qsxYzpuZ6tJnHICnFvqXYkabw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Joseu led the group on replacing our 20 year old water heater. He identified the problem and broke the news of needing a replacement water heater very gently. Unfortunately on the process, the drain hose came loose from the drain for the washing machine. When we noticed, lots of water had entered our kitchen and den. One call to Joseu and he returned within minutes with a wet vacuum. We are appreciative of his diligence in returning to help us with the clean up.",
+      "Images": null,
+      "When": "Edited a year ago",
+      "review_id": "ChZDSUhNMG9nS0VOX2I1cmlTcE5pUU1nEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/110184946668350850333/reviews?hl=en-US",
+      "posted_at_unix_micros": 1748116639190768,
+      "updated_at_unix_micros": 1748267207969588,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Joseu led the group on replacing our 20 year old water heater. He identified the problem and broke the news of needing a replacement water heater very gently. Unfortunately on the process, the drain hose came loose from the drain for the washing machine. When we noticed, lots of water had entered our kitchen and den. One call to Joseu and he returned within minutes with a wet vacuum. We are appreciative of his diligence in returning to help us with the clean up.",
+      "text_translated": "",
+      "reply_text_original": "Thank you for trusting us !",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1750049143000000,
+      "reply_updated_at_unix_micros": 1750049143000000,
+      "published_at": "2025-05-24T19:57:19.190768Z"
+    },
+    {
+      "Name": "robert lynch",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJubYsVaWqCwIhd6Bfze2t1LsO99F6-vZE5lqVV6HAzi_5sbw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "During the Sneauxpocalypse of 2025 in the Big Freezy, Internal Pipe Sewer & Drain Services was the only plumber willing to come unclog our main sewer line. They performed the service within 20 minutes of calling. The cost was more than reasonable and over $100 less than competitors that were unwilling to perform the service that day (despite being open \"24/7\").\n\nI have only used them to snake the main sewer drain, but I assure you that I will call them again for my plumbing needs. Good company.",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURfa3NxUXJRRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/115894848193719394876/reviews?hl=en-US",
+      "posted_at_unix_micros": 1737592355615986,
+      "updated_at_unix_micros": 1737592355615986,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "During the Sneauxpocalypse of 2025 in the Big Freezy, Internal Pipe Sewer & Drain Services was the only plumber willing to come unclog our main sewer line. They performed the service within 20 minutes of calling. The cost was more than reasonable and over $100 less than competitors that were unwilling to perform the service that day (despite being open \"24/7\").\n\nI have only used them to snake the main sewer drain, but I assure you that I will call them again for my plumbing needs. Good company.",
+      "text_translated": "",
+      "published_at": "2025-01-23T00:32:35.615986Z"
+    },
+    {
+      "Name": "NOLA 9299",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJmpqBXTlx9fQsLJ8uU7xKr90dwl5eMl4zFmYdfG6KGzy2iSg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Josue and dajour very prompt getting to my house to fix the problem had a clog in my main line and was fixed no more then 20 minutes. They alose cleaned up after themselves so i could get my guest bathroom ready for company this week definitely recommend",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201TFYyTk1hM3A2T1RFM1ZVbFRNeTF0WDI5UmVHYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/110238139342909367067/reviews?hl=en-US",
+      "posted_at_unix_micros": 1750291113113193,
+      "updated_at_unix_micros": 1750291113113193,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Josue and dajour very prompt getting to my house to fix the problem had a clog in my main line and was fixed no more then 20 minutes. They alose cleaned up after themselves so i could get my guest bathroom ready for company this week definitely recommend",
+      "text_translated": "",
+      "reply_text_original": "We appreciate your review!",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1752199986000000,
+      "reply_updated_at_unix_micros": 1752199986000000,
+      "published_at": "2025-06-18T23:58:33.113193Z"
+    },
+    {
+      "Name": "William Tucker",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKX4lDjxyLsZV-PtVt3jzzThMuR2Ed_HEvxVYKbpkgr93JA5A=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Needed emergency Jet to unclog after Rotor Rooter couldn't reach it, and got paid for that unfinished job , ( thanks for nothing)\nThe 2nd  gentleman we called showed up and did the Job and was gone in An hour.  Great job. I would recommend his business. To you!",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURwdE9qaXp3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107138050023606396907/reviews?hl=en-US",
+      "posted_at_unix_micros": 1692226570010519,
+      "updated_at_unix_micros": 1692226570010519,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Needed emergency Jet to unclog after Rotor Rooter couldn't reach it, and got paid for that unfinished job , ( thanks for nothing)\nThe 2nd  gentleman we called showed up and did the Job and was gone in An hour.  Great job. I would recommend his business. To you!",
+      "text_translated": "",
+      "published_at": "2023-08-16T22:56:10.010519Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null,
+  "site_kind": "none"
+}
